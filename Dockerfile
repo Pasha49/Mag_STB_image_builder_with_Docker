@@ -8,6 +8,7 @@ RUN dpkg --add-architecture i386 && \
     lib32z1 \
     lib32stdc++6 \
     libc6:i386 \
+    gnupg2 \
     tar \
     wget \
     curl \
