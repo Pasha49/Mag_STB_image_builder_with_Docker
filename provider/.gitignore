@@ -6,3 +6,5 @@ secret.key
 shadow
 stb_custom.bin
 stb_custom2.bin
+patch_24_250_libstbplayer.so
+patch_24_254_libstbplayer.so

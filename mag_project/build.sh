@@ -85,6 +85,13 @@ if [ "$?" != "0" ]; then
 fi
 EOF
 
+# :)
+#echo " -> Copying patched libstbplayer"
+#cp -f "/workspace/provider/libstbplayer.so" "rootfs_dir/home/default/libstbplayer.so"
+
+echo " -> Applying internal portal settings"
+cp -rf "/workspace/provider/portal/home" "rootfs_dir/"
+
 echo -e "\n${CYAN}[STEP 6/10] Preparing Kernel, Env, and Public Key...${NC}"
 cp "/workspace/deps/$KERNEL_FILE" "images/vmlinux.bin.mag${MODEL}"
 cp "/workspace/provider/env.txt" "images/env_mag${MODEL}.txt"
