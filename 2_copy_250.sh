@@ -3,7 +3,7 @@
 #mag250
 
 if [ -d "mag_project/deps" ]; then
-    find mag_project/deps -mindepth 1 -delete
+    find mag_project/deps -mindepth 1 -not -name ".gitkeep" -delete
 fi
 
 cp -f deps/Operator_utilities_STMicro.tar.gz mag_project/deps/Operator_utilities_STMicro.tar.gz
