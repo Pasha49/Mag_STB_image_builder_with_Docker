@@ -34,3 +34,4 @@
 ```
 
 Финальный файл образа будет в каталоге `mag_project`. При включенной переменной `DEBUG_MODE` рядом будет каталог с rootfs собранного образа. Очистить после сборки от всех каталогов можно скриптом `./CLEAR_DEBUG.sh`.
+Подпись публичным ключом (`OP_KEY=STB_PUBLIC`) для промежуточного образа, после которого подписывать операторским ключом. ([Документация](https://wiki.infomir.eu/eng/set-top-box/for-developers/stb-linux-webkit/customization/image-making-on-example-of-mag254/customimage-preparing-making-for-mag254)).

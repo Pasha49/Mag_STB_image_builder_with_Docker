@@ -34,3 +34,4 @@ Build the firmware. `./START_250_254.sh {STB model(s)}`. Examples:
 ./START_250_254.sh 250 254
 ```
 The final image file will be generated in the `mag_project` directory. If the `DEBUG_MODE` variable is enabled, a directory containing the rootfs of the built image will be created next to it. You can clean up all generated directories after the build by running the `./CLEAR_DEBUG.sh` script.
+Signing with a public key (`OP_KEY=STB_PUBLIC`) for the transitional image, after which signing with an operator key is performed. ([Documentation](https://wiki.infomir.eu/eng/set-top-box/for-developers/stb-linux-webkit/customization/image-making-on-example-of-mag254/customimage-preparing-making-for-mag254)).
